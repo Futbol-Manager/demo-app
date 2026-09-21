@@ -194,7 +194,7 @@
         <div class="staff-header">
           <i class="bi bi-people-fill staff-icon"></i>
           <h3 class="staff-title">{{ 'INFO_EQUIPO.STAFF_TITLE' | translate }}</h3>
-          <ng-container *ngIf="coaches.length < 4 && (team.userId == usuarioActual?.userId || usuarioActual?.profileType?.profileId == 1)">
+          <ng-container *ngIf="team.userId == usuarioActual?.userId || usuarioActual?.profileType?.profileId == 1">
             <button type="button" class="btn-invite" (click)="abrirModalInvitarEntenador()">
               <i class="bi bi-person-plus-fill"></i>
               {{ 'INFO_EQUIPO.INVITAR' | translate }}
