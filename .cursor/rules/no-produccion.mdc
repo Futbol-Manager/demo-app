@@ -1,6 +1,7 @@
 ---
-description: Reglas de seguridad para proteger el entorno de producción de Sphaira. Aplica siempre.
-alwaysApply: true
+description: Reglas de seguridad de producción para el frontend demo-app
+globs: **/*
+alwaysApply: false
 ---
 
 # PROHIBIDO: Afectar producción
